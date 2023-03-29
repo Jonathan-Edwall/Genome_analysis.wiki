@@ -40,6 +40,14 @@
 |Differential expression analysis| |	Deseq2|?|
 
 ### Attention to checkpoints
+| Checkpoint (begin this analysis step at this date) | Date| 
+| --- | ----------- |
+|Genome Assembly | 13/4|
+|Annotation | 25/4|
+|RNA mapping | 10/5|
+|Oral presentation script handin | 16/5|
+|Finalized Github repository of the project| 17/5|
+
 ### Plan for long running times
 
 ## Data management plan
