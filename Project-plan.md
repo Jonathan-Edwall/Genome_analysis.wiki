@@ -3,8 +3,16 @@
 ### Goals
 ### Type of sample
 ### Type of data
+
+
+
 |Data| Sample type | Sequencing method |
+| --- | ----------- | ----------- |
 |DNA| Fruit stalk of durian | Pacbio |
+
+
+| Header | Title |
+| Paragraph | Text |
 
 | Syntax | Description |
 | --- | ----------- |
