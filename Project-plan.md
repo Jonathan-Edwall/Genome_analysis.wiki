@@ -6,18 +6,15 @@
 
 
 
-|Data| Sample type | Sequencing method |
+|Data source | Sample type | Sequence type|
 | --- | ----------- | ----------- |
-|DNA| Fruit stalk of durian | Pacbio |
+|DNA| Fruit stalk of durian | Pacbio long reads |
+|DNA| Fruit stalk of durian | Illumina short reads |
+|RNA| Fruit arils from Musan King, Monthong, and Puang Manee | Illumina short reads |
+|RNA| Root,Stem and leaf from Musan King, Monthong, and Puang Manee | Illumina short reads |
 
 
-| Header | Title |
-| Paragraph | Text |
 
-| Syntax | Description |
-| --- | ----------- |
-| Header | Title |
-| Paragraph | Text |
 
 ## Which analyses/softwares
 ### Flowchart
