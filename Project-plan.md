@@ -2,6 +2,7 @@
 ## Overview of the project
 The goal of the project will be to generate an draft de novo genome assembly of the tropical fruit Durian zibethinus.
 By using DNA Single-molecule sequencing (PacBio) and DNA short reads (Illumina), an assembly of the highly heterozygous durian genome will be made, striving for chromosome-scale resolution. To perform structural annotation of the genome, RNA data will also be used in form of a sampled transcriptome of Durian zibethinus.
+
 On top of the genome assembly, transcriptomic analysis will be performed on durian fruits, aswell as other parts of the plant.
 The RNA samples will be compared to three other culvitars within the Durio genus and interessting regulation patterns aswell as biological pathways will be searched for using differential expression analysis, to try to find the distinguishing features of Durian zibethinus compared to its genus.
 ### Goals
@@ -23,7 +24,7 @@ The RNA samples will be compared to three other culvitars within the Durio genus
 
 
 ## Time frame
-|Analysis|Type|Software|Running time|
+|Analysis|Type|Software|Estimated running time|
 | --- | ----------- | ----------- | ----------- |
 |Reads|preprocessing PacBio|Canu|≈17h(4 cores)|
 |Assembly masking| | RepeatMasker|?|
