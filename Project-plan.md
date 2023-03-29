@@ -30,11 +30,11 @@
 |Mapping (Aligner)|DNA|BWA|≈1h(2cores)|
 |Short read quality check|RNA |	FastQC|?|
 |Short read trimming|RNA|Trimmomatic |	?|
-|DNA assembly correction|Sam file& clean short reads|Pilon≈30min|
-|Assembly evaluation|FastaQuast|<15min(1core)|
+|DNA assembly correction|Sam file& clean short reads| Pilon |≈30min|
+|Assembly evaluation| |Quast|<15min(1core)|
 |Functional annotation| |eggNOGmapper|?|
 |Structural annotation|Eukaryotes|Braker	|≈ ?|
-|RNA assembly |	IlluminaRNA |	Trinity|	|≈5.5h(4cores)|
+|RNA assembly |	IlluminaRNA |Trinity|≈5h30min(4cores)|
 |Aligner (Mapping)|	EukaryoticRNA|	STAR|	≈15min(8cores)|
 |Read counting|	|	HTseq2|	?|
 |Differential expression analysis| |	Deseq2|?|
