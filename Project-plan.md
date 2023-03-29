@@ -44,3 +44,5 @@
 
 ## Data management plan
 ### Example structure
+
+![Data management plan](https://user-images.githubusercontent.com/92929542/228580691-24bb6518-3a61-4922-94b4-6acacb507009.png)
