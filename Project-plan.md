@@ -6,6 +6,11 @@
 |Data| Sample type | Sequencing method |
 |DNA| Fruit stalk of durian | Pacbio |
 
+| Syntax | Description |
+| --- | ----------- |
+| Header | Title |
+| Paragraph | Text |
+
 ## Which analyses/softwares
 ### Flowchart
 
