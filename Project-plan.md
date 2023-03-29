@@ -18,10 +18,26 @@
 
 ## Which analyses/softwares
 ### Flowchart
+![Project plan - Analysis   softwares](https://user-images.githubusercontent.com/92929542/228569829-583e3fcd-8a71-4a54-8b51-098397d8ed68.png)
 
-![Project plan - Analysis   softwares](https://user-images.githubusercontent.com/92929542/228553318-37142612-c85f-4eaf-a7ea-d45e15710896.png)
+
 
 ## Time frame
+|Analysis|Type|Software|Running time|
+| --- | ----------- | ----------- | ----------- |
+|Reads|preprocessing PacBio|Canu|≈17h(4 cores)|
+|Assembly masking| | RepeatMasker|?|
+|Mapping (Aligner)|DNA|BWA|≈1h(2cores)|
+|Short read quality check|RNA |	FastQC|?|
+|Short read trimming|RNA|Trimmomatic |	?|
+|DNA assembly correction|Sam file& clean short reads|Pilon≈30min|
+|Assembly evaluation|FastaQuast|<15min(1core)|
+|Functional annotation| |eggNOGmapper|?|
+|Structural annotation|Eukaryotes|Braker	|≈ ?|
+|RNA assembly |	IlluminaRNA |	Trinity|	|≈5.5h(4cores)|
+|Aligner (Mapping)|	EukaryoticRNA|	STAR|	≈15min(8cores)|
+|Read counting|	|	HTseq2|	?|
+|Differential expression analysis| |	Deseq2|?|
 
 ### Attention to checkpoints
 ### Plan for long running times
