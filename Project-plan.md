@@ -46,3 +46,11 @@
 ### Example structure
 
 ![Data management plan](https://user-images.githubusercontent.com/92929542/228580691-24bb6518-3a61-4922-94b4-6acacb507009.png)
+
+Where the data being used will be divided up like this:
+![image](https://user-images.githubusercontent.com/92929542/228581674-aab4a98b-7d89-4c9a-99c5-a869baccb091.png)
+Where the results will be divided up like this:
+![image](https://user-images.githubusercontent.com/92929542/228581713-ce3b7025-1b63-410b-8500-1a62d1c2d4fc.png)
+
+
+
