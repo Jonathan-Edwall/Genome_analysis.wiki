@@ -6,7 +6,8 @@
 
 ## Which analyses/softwares
 ### Flowchart
-![Project plan - Analysis   softwares](https://user-images.githubusercontent.com/92929542/228553026-a45b90fb-5669-4891-a0b1-498a6aa0ffbb.png)
+
+![Project plan - Analysis   softwares](https://user-images.githubusercontent.com/92929542/228553318-37142612-c85f-4eaf-a7ea-d45e15710896.png)
 
 ## Time frame
 
