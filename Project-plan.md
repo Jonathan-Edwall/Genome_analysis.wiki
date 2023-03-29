@@ -3,6 +3,8 @@
 ### Goals
 ### Type of sample
 ### Type of data
+|Data| Sample type | Sequencing method |
+|DNA| Fruit stalk of durian | Pacbio |
 
 ## Which analyses/softwares
 ### Flowchart
