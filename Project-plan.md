@@ -19,8 +19,7 @@ The RNA samples will be compared to three other cultivars within the Durio genus
 
 ## Which analyses/softwares
 ### Flowchart
-![Project plan - Analysis   softwares](https://user-images.githubusercontent.com/92929542/228569829-583e3fcd-8a71-4a54-8b51-098397d8ed68.png)
-
+![Version 2 - Project plan - Analysis   softwares](https://user-images.githubusercontent.com/92929542/231494848-c80e286b-72cf-4c9b-9c8e-9f6543910c4e.png)
 
 
 ## Time frame
