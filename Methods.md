@@ -7,7 +7,7 @@
 # Genome assembly
 ## DNA Assembly
 ### Canu (step 1)
-Canu is a de novo whole-genome shotgun (WGS) assembler, meaning an assembler that does not rely on a reference genome. It reconstructs long sequences of genomic DNA from the randomly fragmented data produced by long-read sequencing (Pacbio PacBio RS II in the case of this study).
+Canu is a de novo whole-genome shotgun (WGS) assembler, meaning an assembler that does not rely on a reference genome. It reconstructs long sequences of genomic DNA from the randomly fragmented data produced by long-read sequencing (Pacbio PacBio RS II reads in the case of this study).
 
 <b> The assembler phases will be: <b/>
 
