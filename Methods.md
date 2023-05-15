@@ -1,27 +1,29 @@
+# Preprocessing
+## Reads quality control
+### FastQC (step 2 & 4) 
 ## Reads preprocessing
-# FastQC (step 2 & 4) 
-# Trimmomatic (step 3 & 9)
+### Trimmomatic (step 3 & 9)
 
-### Genome assembly
+# Genome assembly
 ## DNA Assembly
-# Canu (step 1)
-# Pilon (step 6)
-# Repeatmasker (step 8)
+### Canu (step 1)
+### Pilon (step 6)
+### Repeatmasker (step 8)
 ## Mapping
-# BWA (step 5)
+### BWA (step 5)
 ## Assembly evaluation
-# Quast (step 7)
-### Genome annotation
+### Quast (step 7)
+# Genome annotation
 ## Mapping
-# Star (step 10 and 14)
+### Star (step 10 and 14)
 ## Annotation
-# Braker (step 11)
-# Eggnogmapper (step 12)
+### Braker (step 11)
+### Eggnogmapper (step 12)
 ## Visualization of the genomes
-# IGV (step 13)
+### IGV (step 13)
 
-### Differential expression
+# Differential expression
 ## Read counting
-# HTseq
-## Expression analyses
-# DEseq2
+### HTseq (step 14)
+## Expression analyses 
+### DEseq2 (step 15)
