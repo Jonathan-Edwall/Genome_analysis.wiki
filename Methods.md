@@ -304,11 +304,9 @@ getAnnoFastaFromJoingenes.py -g genome.fa -f GeneMark-ET/genemark.gtf -o get_Ann
 
 
 ### Eggnogmapper (step 12)
-## Visualization of the genomes
-### IGV (step 13)
 
 # Differential expression
 ## Read counting
-### HTseq (step 14)
+### HTseq (step 13)
 ## Expression analyses 
-### DEseq2 (step 15)
+### DEseq2 (step 14)
