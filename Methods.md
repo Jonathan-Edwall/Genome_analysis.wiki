@@ -187,6 +187,49 @@ https://quast.sourceforge.net/docs/manual.html
 # Genome annotation
 ## Mapping
 ### Star (step 10 and 14)
+Spliced Transcripts Alignment to a Reference (STAR) is a fast RNA-seq read mapper that maps to a reference genome/assembly. It detects splice-junctions between exons and fusion reads.  
+
+In this project star is used on the rna-seq sequences retrieved from Illumina HiSeq 2500. It  was used on RNA-seq reads mapped to the pilon assembly (step 10 in the workflow, on the reads coming from the library named WTS_D1_MSK_ARIL1).
+It was then used again for the 8 independent rna-seq samples (step 14 in the workflow), where these reads got mapped against the same pilon assembly as in step 10.  
+
+<b> Source: </b>
+
+https://github.com/alexdobin/STAR/blob/master/doc/STARmanual.pdf
+
+#### Generating indices
+To be able to map the rna-seq reads, it is first required to generate genome indices of the reference assembly/genome. This is done by using the --runMode genomeGenerate option.
+
+<b> Example command: </b>  
+
+STAR \
+--genomeFastaFiles $masked_assembly_dir/pilon_assembly_improvement.fasta.masked \
+--genomeDir $genome_index_dir \
+--runMode genomeGenerate  
+
+<b> Where: </b>  
+
+•	--genomeFastaFiles: Specifies the assembly file that will be mapped against  
+•	--genomeDir: Specifies the directory the generated index file of the assembly will be stored in
+(in other words the output directory)  
+•	--runMode genomeGenerate: Specifies that the runmode of STAR is to generate a genome index  
+
+#### Mapping the RNA to the assembly
+
+<b> Example command: </b>
+STAR \
+--runThreadN 8 \
+--genomeDir $genome_index_dir/ \
+--readFilesIn $trimmed_cDNA_dir/illumina_cDNA_trimmed_*P.fq.gz \
+--readFilesCommand zcat \
+--outSAMtype BAM Unsorted SortedByCoordinate
+<b> Where: </b>  
+
+•	--runThreadN: Specifies number of threads used in the alignment process  
+•	--genomeDir: Specifies the directory where the previously generated genome index is stored in  
+•	--readFilesIn: Specifies the rna-seq files that will be mapped  
+•	--readFilesCommand zcat: Specifies that the rna-seq files are in gzip format and will be unzipped using zcat, to be used by star.   
+•	--outSAMtype BAM Unsorted SortedByCoordinate: Specifies that the outputformat will be in BAM-format.  “Unsorted” means that a unsorted BAM-file will be generated & “SortedByCoordinate” means that a BAM-file sorted by genomic coordinates will be also generated. For this project, generating an unsorted BAM-file is not necessairy.
+
 ## Annotation
 ### Braker (step 11)
 ### Eggnogmapper (step 12)
