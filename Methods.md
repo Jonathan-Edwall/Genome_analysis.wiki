@@ -16,6 +16,29 @@ https://manpages.ubuntu.com/manpages/trusty/man1/fastqc.1.html
 
 ## Reads preprocessing
 ### Trimmomatic (step 3 & 9)
+Trimmomatic is a program that can be used to trim and crop Illumina (FASTQ) data as well as to remove adapters. These adapters can pose a real problem depending on the library preparation and downstream application. There are two major modes of the program: Paired end mode and Single end mode. In this project, Paired end mode is used (PE). This mode will ensure that the two reads generated from the same DNA-fragment will be kept together (maintains the correspondence of read pairs) and will also use the information contained in these read pairs to more efficiently find adapter sequences or PCR-primer fragments, so that they can be trimmed away.  
+In this project trimmomatic is used on the sequences retrieved from sequencing using Illumina HiSeq 2500. It was used on the reads from the whole genome sequencing on DNA (step 3 in the workflow) and also on RNA-seq reads (step 9 in the workflow, on the reads coming from the library named WTS_D1_MSK_ARIL1).  
+
+<b> Example command: </b>  
+java -jar $TRIMMOMATIC_ROOT/trimmomatic.jar PE \  
+$Rna_untrimmed_reads_dir/SRR6040095_scaffold_10*fastq.gz \  
+-baseout illumina_cDNA_trimmed.fq.gz \  
+LEADING:3 \  
+TRAILING:3 \  
+SLIDINGWINDOW:4:15 \  
+MINLEN:36 \     
+<b> Where: </b>  
+•	java -jar $TRIMMOMATIC_ROOT/trimmomatic.jar: Command specifying that a JAR file will be executed aswell as the path to this JAR file (trimmomatic.jar file).
+•	PE: Parameter that specifies that the program is run in Paired End mode (compared to single end mode also known as SE), because of paired-end input data.  
+•	<>: The user specifies the file or the several fastq-files that will be trimmed by trimmomatic.  
+•	-baseout: Argument to specify the basename of the output-files. In other words, the file name excluding the file format  
+•	LEADING: Bases in the leading (beginning) end of a read which have a quality score below the user specified  threshold value, gets pruned away (trimmed).  
+•	TRAILING: Bases in the trailing end of a read which have a quality score below the user specified  threshold value, gets pruned away (trimmed).  
+•	SLIDINGWINDOW: Performs a sliding window trimming approach. Trimmomatic will start to scan at the 5‟ end and then clip the read once the average quality within the sliding window falls below a threshold.  
+•	MINLEN: Parameter that specifies the minimum length of reads. If the length of a read is shorter than the specified value, the read will be discarded from the file.  
+
+<b> Source: </b>  
+http://www.usadellab.org/cms/uploads/supplementary/Trimmomatic/TrimmomaticManual_V0.32.pdf
 
 # Genome assembly
 ## DNA Assembly
