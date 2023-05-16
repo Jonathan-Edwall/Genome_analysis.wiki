@@ -350,5 +350,33 @@ http://eggnog-mapper.embl.de/
 # Differential expression
 ## Read counting
 ### HTseq (step 13)
+HTSeq is a Python package that will be used for counting reads that map on genomic features. It is an essential step for looking at the expression of particular genes and doing a differential expression analysis, since HTSeq gives you information about how many reads map to different genomic features (i. e. genes).  
+
+In this project, HTseq was run for all of the rna-seq samples that was mapped in step 14 of star and each of these samples received their corresponding gene-count file from HTseq.
+
+<b> Example command: </b>  
+
+htseq-count --format bam  --order pos --stranded no --nonunique none --type exon --idattr gene_id \  
+$mapped_rna_dir/monthong_aril_1_*.sortedByCoord.out.bam \  
+$gene_feature_file_dir/genemark.gtf \  
+\> monthong_aril_1_counts.txt  
+  
+<b> Where:</b>  
+
+•	--format bam: Specifies that the input-files will be in BAM-format  
+•	--order pos: Specifies that the input-file will be sorted by position  
+(This was achieved by using this option in step 14 star: --outSAMtype BAM SortedByCoordinate)
+•	--stranded no: Specifies that the data is not stranded. A read is considered overlapping with a feature regardless of whether it is mapped to the same or the opposite strand as the feature.  
+•	--nonunique none: Reads that align to or are assigned to more than one feature in the overlap will not be included in the gene count.  
+•	--type exon: Specifies that counts should be calculated based on the exonic regions.  
+•	--idattr gene_id: Specifies that the gene identifier should be extracted from the "gene_id" attribute in the genemark.gtf-file.  
+•	<alignment_file.bam >: The sorted input BAM file (generated from star) containing the mapped RNA-seq reads is specified   
+•	<gff_file>: The GTF file that contains gene features is specified  
+•	> monthong_aril_1_counts.txt: The output of htseq-count is a gene-count file sent to a new file called monthong_aril_1_counts.txt, in this example.  
+
+<b> Source: </b>  
+
+https://htseq.readthedocs.io/en/release_0.9.1/count.html#count
+
 ## Expression analyses 
 ### DEseq2 (step 14)
