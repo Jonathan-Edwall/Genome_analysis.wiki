@@ -33,6 +33,8 @@ useGrid=false corMaxEvidenceErate=0.15
 •	useGrid is an option for the user to parallelize the assembly to speed up the process, if set True.  
 •	corMaxEvidenceErate is an option to limit read correction to only be made on overlaps with higher error rate than the specified threshold-value.   
 
+<b> Source: </b>  
+https://canu.readthedocs.io/en/latest/quick-start.html
 
 ### Pilon (step 6)
 ### Repeatmasker (step 8)
