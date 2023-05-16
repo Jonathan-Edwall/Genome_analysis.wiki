@@ -221,7 +221,8 @@ STAR \
 --genomeDir $genome_index_dir/ \
 --readFilesIn $trimmed_cDNA_dir/illumina_cDNA_trimmed_*P.fq.gz \
 --readFilesCommand zcat \
---outSAMtype BAM Unsorted SortedByCoordinate
+--outSAMtype BAM Unsorted SortedByCoordinate  
+
 <b> Where: </b>  
 
 •	--runThreadN: Specifies number of threads used in the alignment process  
