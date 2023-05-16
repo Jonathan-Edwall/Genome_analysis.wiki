@@ -395,3 +395,9 @@ dependence in the counted reads against gene features under different conditions
 •	Heatmap of 10 most diverging genes   
 •	Volcano plot  
 
+<b> Sources: </b>  
+
+https://bioc.ism.ac.jp/packages/2.14/bioc/vignettes/DESeq2/inst/doc/beginner.pdf
+https://genomebiology.biomedcentral.com/articles/10.1186/s13059-014-0550-8
+https://lashlock.github.io/compbio/R_presentation.html
+
