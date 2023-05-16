@@ -62,6 +62,7 @@ genomeSize=24.2m \
 -pacbio SRR6037732_scaffold_10.fq.gz \
 useGrid=false corMaxEvidenceErate=0.15  
 <b> Where: </b>  
+  
 •	-p: a parameter that sets the prefix for the output files  
 •	-d : parameter that sets the output directory for the canu run  
 •	-genomeSize: an option for the user to estimate the genome size of the genome to be assembled.  
@@ -76,6 +77,38 @@ https://canu.readthedocs.io/en/latest/quick-start.html
 ### Repeatmasker (step 8)
 ## Mapping
 ### BWA (step 5)
+BWA is a program used for mapping (aligning) low-divergent sequences against a large reference genome.
+
+<b> Source: </b>:    
+https://bio-bwa.sourceforge.net/bwa.shtml
+#### BWA index
+BWA index is a tool used for indexing “the reference genome/assembly” (which is the specified input fasta-file) that will thereafter be used by BWA to efficiently perform the mapping of reads to this “reference genome”. In this project, the mapped reads were the trimmed illumina short reads generated from whole genome sequencing and the “reference assembly” was the PacBio-reads assembly generated from canu.  
+<b> Example command: </b>  
+    	
+bwa index $assembly_contig_dir/canu_assembly.contigs.fasta  
+
+<b> Where: </b>  
+      
+•	Bwa index: Specifies that the program runs in indexing-mode.         
+•	<>: Specifies which fasta-file the index will be made for.        
+
+#### BWA-MEM
+Maps the short reads to the reference assembly
+
+<b> Example command: </b>
+     
+bwa mem $assembly_contig_dir/canu_assembly.contigs.fasta $trimmed_short_reads_dir/illumina_trimmed*P.fq.gz \
+-t 2 | samtools sort -O bam -> bwa_hybrid_aligned_sorted.bam  
+
+<b> Where: </b>
+      
+•	Bwa mem <reference> <mapped reads>: Specifies that the program will map reads to the reference genome/assembly    
+•	-t: Specifies the number of threads to be used by the program.    
+•	|: Pipeline symbol that ensures that the output from BWA-MEM will be input for next command in the pipeline    
+•	samtools sort -O bam -> bwa_hybrid_aligned_sorted.bam: To make the output ready for pilon (it needs to be in sorted bam-format), the aligned reads gets sorted using samtools sort. Then the reads gets converted to bamformat (binary alignment/map format) using -O bam. Lastly, the file outputname gets specified using “->”   
+
+
+
 ## Assembly evaluation
 ### Quast (step 7)
 # Genome annotation
