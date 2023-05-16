@@ -20,6 +20,20 @@ Canu is a de novo whole-genome shotgun (WGS) assembler, meaning an assembler tha
 
 The output of Canu is a set of polished contigs that represent the assembled genome or genomic regions
 
+<b> Example command </b>  
+canu -p canu_assembly -d /home/joed4996/Genome_analysis_local_rep/results/02_genome_assembly/canu \
+genomeSize=24.2m \
+-pacbio SRR6037732_scaffold_10.fq.gz \
+useGrid=false corMaxEvidenceErate=0.15  
+<b> where: </b>  
+•	-p: a parameter that sets the prefix for the output files  
+•	-d : parameter that sets the output directory for the canu run  
+•	-genomeSize: an option for the user to estimate the genome size of the genome to be assembled.  
+•	-pacbio: sets pacbio as the source of the raw long reads & additionally as an argument, receives the input file of long read data that the assembly will be based on.  
+•	useGrid is an option for the user to parallelize the assembly to speed up the process, if set True.  
+•	corMaxEvidenceErate is an option to limit read correction to only be made on overlaps with higher error rate than the specified threshold-value.   
+
+
 ### Pilon (step 6)
 ### Repeatmasker (step 8)
 ## Mapping
