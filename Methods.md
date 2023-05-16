@@ -74,6 +74,41 @@ useGrid=false corMaxEvidenceErate=0.15
 https://canu.readthedocs.io/en/latest/quick-start.html
 
 ### Pilon (step 6)
+Pilon is a program that can improve draft assemblies by correcting errors in the consensus sequence. Pilon uses short reads alignment against long reads assemblies, to identify inconsistencies between the input genome and the mapped reads.
+It then attempts to make improvements to the input genome, including:  
+
+•	Single base differences  
+•	Small indels  
+•	Larger indel or block substitution events  
+•	Gap filling  
+•	Identification of local misassemblies, including optional opening of new gaps  
+
+In this project, the “short reads alignment“ are the mapped illumina WGS short reads to the canu assembly (done in step 5 using BWA), and “the long reads assembly” is the PacBio long read assembly made by canu (done in step 1). 
+
+<b> Example command: </b>  
+
+java -jar $PILON_HOME/pilon.jar \  
+
+--genome $assembly_dir/canu_assembly.contigs.fasta \  
+--bam $bwa_dir/bwa_hybrid_aligned_sorted.bam \  
+--threads 2 \  
+--output pilon_assembly_improvement \  
+--outdir $Result_dir  
+  
+<b> Where: </b>  
+
+•	java -jar $PILON_HOME/pilon.jar: Command specifying that a JAR file will be executed aswell as the path to this JAR file (pilon.jar).  
+•	--genome: Specifies the input genome assembly fasta file we are trying to improve.   
+•	--bam: Specifies the BAM-file containing aligned reads. It is required that this is a sorted bam-file.  
+•	--threads: Specifies the number of threads the program can use.  
+•	--output: Specifies the prefix for the output-files from Pilon.  
+•	--outdir: Specifies the output directory where the output files will be stored in.  
+
+<b> Source: </b>  
+
+https://github.com/broadinstitute/pilon/wiki
+
+
 ### Repeatmasker (step 8)
 ## Mapping
 ### BWA (step 5)
