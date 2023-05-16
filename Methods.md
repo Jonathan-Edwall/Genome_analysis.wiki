@@ -233,6 +233,76 @@ STAR \
 
 ## Annotation
 ### Braker (step 11)
+Braker is a fully automated prediction of protein coding gene structures with GeneMark-
+ES/ET and AUGUSTUS in novel eukaryotic genomes. 
+Braker uses both genomic and RNA-Seq data to generate gene structure annotations in novel genomes.
+It uses the extrinsic evidence from RNA-seq alignments to generate accurate gene models. It then uses GeneMark-ET and AUGUSTUS for the gene prediction.  
+
+<b> Source: <b/>  
+
+https://github.com/Gaius-Augustus/BRAKER#running-braker
+#### Commands needed to be set up in the working directory before running braker
+
+module load bioinfo-tools  
+module load braker/2.1.1_Perl5.24.1  
+module load augustus/3.2.3_Perl5.24.1  
+module load bamtools/2.5.1  
+module load blast/2.9.0+  
+module load GenomeThreader/1.7.0  
+module load samtools/1.8  
+module load GeneMark/4.33-es_Perl5.24.1    
+•	These commands loads the necessairy modules
+
+chmod a+w -R /home/<your_username>/working_directory/augustus_config/species/  
+•	This command gives AUGUSTUS writing access to the configuration file  
+cp -vf /sw/bioinfo/GeneMark/4.33-es/snowy/gm_key $HOME/.gm_key  
+•	This command copies the GeneMark key to the home directory:  
+source $AUGUSTUS_CONFIG_COPY  
+•	This command copies the configuration file for AUGUSTUS  
+
+#### Running Braker  
+
+<b> Example command: </b>  
+
+braker.pl \  
+--useexisting \  
+--workingdir=$HOME/Genome_analysis_local_rep/results/03_genome_annotation/braker_softmasked/ \  
+--AUGUSTUS_CONFIG_PATH=$HOME/Genome_analysis_local_rep/results/03_genome_annotation/braker_softmasked/augustus_config/ \  
+--AUGUSTUS_BIN_PATH=/sw/bioinfo/augustus/3.4.0/snowy/bin/ \  
+--AUGUSTUS_SCRIPTS_PATH=/sw/bioinfo/augustus/3.4.0/snowy/scripts/ \  
+--GENEMARK_PATH=/sw/bioinfo/GeneMark/4.33-es/snowy/ \  
+--softmasking \  
+--cores=8 \  
+--genome=$masked_assembly_dir/pilon_assembly_improvement.fasta.masked \  
+--bam=$rna_mapped_dir/RNAseq_aligned.out.bam \    
+
+<b> Where: </b>  
+
+•	--useexisting: existing gene prediction files will be used if available, rather than generating new predictions.  
+•	--workingdir: Specifies the working directory, where the output files will be stored.  
+•	--AUGUSTUS_CONFIG_PATH: Specifies the path to the directory containing the configuration files used for the AUGUSTUS gene prediction tool.  
+•	--AUGUSTUS_BIN_PATH: Specifies the path to the directory containing the AUGUSTUS binary executables  
+•	--AUGUSTUS_SCRIPTS_PATH:  Specifies the path to the directory containing the AUGUSTUS scripts  
+•	--GENEMARK_PATH: Specifies the path to the directory containing the GENEMARK-ES gene prediction tool  
+•	--softmasking: Specifies soft masking will be used during gene prediction (this is used because the assembly genome has been softmasked by repeatmasker). In order to predict genes accurately in a novel genome, the genome should be masked for repeats. This will avoid the prediction of false positive gene structures in repetitive and low complexitiy regions  
+•	--cores: Specifies the number of cores to be used in BRAKER.  
+•	--genome: Specifies the genome assembly file  
+•	--bam: Specifies the RNA-seq alignment file in BAM-format (this file must be sorted by genome coordinates)  
+
+#### getAnnoFastaFromJoingenes.py to generate protein sequence files in FASTA-format from the braker output
+This script will need to be run to later perform functional annotation using eggnogmapper (where you use either the generated get_Anno_Fasta.aa  or get_Anno_Fasta.codingseq files)  
+
+<b> Example command: </b>
+
+getAnnoFastaFromJoingenes.py -g genome.fa -f GeneMark-ET/genemark.gtf -o get_Anno_Fasta
+
+<b> Where: </b>:  
+
+•	-g: Specifies the genome assembly file in fasta-format.  
+•	-f: Specifies the gene annotation file (GTF) to be used.  
+•	-o: Specifies the filename prefix for the output files  
+
+
 ### Eggnogmapper (step 12)
 ## Visualization of the genomes
 ### IGV (step 13)
