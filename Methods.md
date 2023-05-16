@@ -380,3 +380,16 @@ https://htseq.readthedocs.io/en/release_0.9.1/count.html#count
 
 ## Expression analyses 
 ### DEseq2 (step 14)
+DESeq2 is an R package included in Bioconductor to estimate variance-mean
+dependence in the counted reads against gene features under different conditions, and test for differential expression.  
+
+<b> In this project inter and intra-species analysis was done in the differential expression analysis. For: </b>
+•	Intra-species testing,where: Musang king cultivar was tested with samples containing 4 different tissues (Aril,Leaf,Root,Stem)
+•	Inter-species testing,where: Monthong cultivar was tested against the Musang king cultivar, using biological replicates for these cultivars that all contained the same tissue, being fruit arils.  
+
+<b> Using the sources below, an r-script was made for differential gene expression analysis that included these plots for inter and intra-species analysis: </b>  
+
+•	PCA-plot  
+•	Heatmap of 10 most diverging genes   
+•	Volcano plot  
+
