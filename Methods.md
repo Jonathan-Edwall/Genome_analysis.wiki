@@ -303,7 +303,49 @@ getAnnoFastaFromJoingenes.py -g genome.fa -f GeneMark-ET/genemark.gtf -o get_Ann
 •	-o: Specifies the filename prefix for the output files  
 
 
-### Eggnogmapper (step 12)
+### EggNOGmapper (step 12)
+EggNOG-mapper is a tool for fast functional annotation of already predicted sequences (works both for genes and proteins) using precomputed eggNOG-based orthology entries. It has an online web server.  
+
+In this project, <b> eggNOG-mapper web </b> was used to structurally annotate the final genome assembly. The input-file is a final gene set with protein sequences-file, which was retrieved by running the getAnnoFastaFromJoingenes.py script on the braker output in step 11.  
+
+<b> Before the program was run: </b>  
+
+The “get_Anno_Fasta.aa-file” (The final gene set with protein sequences in FASTA format) was gunzipped before it was used in eggNOG-mapper web, using this command:
+gzip -c get_Anno_Fasta.aa > get_Anno_Fasta.aa.gz
+
+With the compressed gene set file eggNOGmapperweb was run using the default parameters and the data was specified as “protein data”. 
+
+<b> The command line version of this eggNOG-mapper web run was the following: </b>  
+
+emapper.py --cpu 20 \  
+--mp_start_method forkserver \  
+--data_dir /dev/shm/ -o out \  
+--output_dir /emapper_web_jobs/emapper_jobs/user_data/MM_bm5q4yhh \  
+--temp_dir /emapper_web_jobs/emapper_jobs/user_data/MM_bm5q4yhh \  
+--override -m diamond \  
+--dmnd_ignore_warnings \  
+--dmnd_algo ctg -i /emapper_web_jobs/emapper_jobs/user_data/MM_bm5q4yhh/queries.fasta \  
+--evalue 0.001 \  
+--score 60 \  
+--pident 40 \  
+--query_cover 20 \  
+--subject_cover 20 \  
+--itype proteins \  
+--tax_scope auto \  
+--target_orthologs all \  
+--go_evidence non-electronic \  
+--pfam_realign none \  
+--report_orthologs \  
+--decorate_gff yes \  
+--excel  > /emapper_web_jobs/emapper_jobs/user_data/MM_bm5q4yhh/emapper.out  2> /emapper_web_jobs/emapper_jobs/user_data/MM_bm5q4yhh/emapper.err
+
+<b> Source: </b>  
+
+https://github.com/eggnogdb/eggnog-mapper/wiki/
+
+<b> Link to EggNOGmapper web: </b>  
+  
+http://eggnog-mapper.embl.de/
 
 # Differential expression
 ## Read counting
