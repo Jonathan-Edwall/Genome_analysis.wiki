@@ -162,6 +162,28 @@ bwa mem $assembly_contig_dir/canu_assembly.contigs.fasta $trimmed_short_reads_di
 
 ## Assembly evaluation
 ### Quast (step 7)
+Quast (short for Quality ASsessment Tool) evaluates how good a newly generated genome assembly is. 
+It can work both with and without (de novo assembly) a reference genome to compare with, and accepts multiple assemblies.  
+
+<b> Example command: </b>  
+
+quast.py \  
+--est-ref-size 24200000 \  
+--output-dir $Result_dir  \  
+$canu_assembly_dir/canu_assembly.contigs.fasta \  
+$pilon_assembly_dir/pilon_assembly_improvement.fasta  
+
+<b> Where: </b>  
+
+•	quast.py: signals that the python-script “quast.py” should be executed  
+•	--est-ref-size: The user can specify the estimated size of the reference genome/assembly for computing NGx statistics, if there is no reference genome (in this case, neither canu nor pilon can be viewed as a reference), specified in the -r option of the quast.  
+•	--output-dir: Specifies where the output files from quast will be saved  
+•	<.fasta>: Specifies which fasta assembly file(s) will be evaluated  
+
+<b> Source: </b>  
+
+https://quast.sourceforge.net/docs/manual.html
+
 # Genome annotation
 ## Mapping
 ### Star (step 10 and 14)
