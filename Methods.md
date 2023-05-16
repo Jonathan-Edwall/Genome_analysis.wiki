@@ -1,6 +1,19 @@
 # Preprocessing
 ## Reads quality control
 ### FastQC (step 2 & 4) 
+FastQC is a high throughput sequence quality control tool, used in this project as a tool to assess the quality of the illumina short reads. For this reason, FastQC is run both on the data before the trimming (step 2 in the workflow) and also on the data after trimming (step 4 in the workflow), so the user can determine if the trimmomatic run improved the quality of the reads and/or the reads are sufficient to use for further analysis.    
+<b> Example command: </b>  
+fastqc -t 2 -o /home/joed4996/Genome_analysis_local_rep/results/01_preprocessing/fastq_1 SRR6058604_scaffold_10.1P.fastq.gz   SRR6058604_scaffold_10.2P.fastq.gz  
+<b> Where: </b>  
+•	-t: Specifies the number of threads to use for processing  
+•	-o: parameter that sets the output directory for the fastqc run  
+•	<>: The user specifies the file or the several fastq-files to be used as input-files for fastqc, from which the quality control will be based on.   
+
+
+<b> Source: </b>  
+https://manpages.ubuntu.com/manpages/trusty/man1/fastqc.1.html
+
+
 ## Reads preprocessing
 ### Trimmomatic (step 3 & 9)
 
@@ -25,7 +38,7 @@ canu -p canu_assembly -d /home/joed4996/Genome_analysis_local_rep/results/02_gen
 genomeSize=24.2m \
 -pacbio SRR6037732_scaffold_10.fq.gz \
 useGrid=false corMaxEvidenceErate=0.15  
-<b> where: </b>  
+<b> Where: </b>  
 •	-p: a parameter that sets the prefix for the output files  
 •	-d : parameter that sets the output directory for the canu run  
 •	-genomeSize: an option for the user to estimate the genome size of the genome to be assembled.  
