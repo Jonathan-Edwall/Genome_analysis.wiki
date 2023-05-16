@@ -110,6 +110,22 @@ https://github.com/broadinstitute/pilon/wiki
 
 
 ### Repeatmasker (step 8)
+RepeatMasker is a program that screens DNA sequences and detects repeats and low complexity regions. To predict genes accurately in a novel genome, the genome should be masked for repeats.
+There are two types of masking on DNA sequences, softmasking (i.e. putting repeat regions into lower case letters and all other regions into upper case letters) and hardmasking (i.e. replacing letters in repetitive regions by the letter N for unknown nucleotide). In this project softmasking was used.  
+
+<b> Example command: </b>  
+
+RepeatMasker -xsmall -species Durio zibethinus $assembly_dir/pilon_assembly_improvement.fasta  
+
+<b> Where: </b>  
+
+•	-xsmall: ensured that softmasking is done, so that the returned file will have repeat regions  in lower case letters and non-repetitive regions will be in capital letters.  
+•	-species: This specifies the species from which you want to have as a reference to guide in the  search for repeats. In the case of a de novo assembly, the most closely related species available is most likely the best option to use here.   
+•	<>: Specifies the input assembly file we want to mask.  
+
+<b> Source: </b>  
+
+[repeatmasker.org/webrepeatmaskerhelp.html](http://repeatmasker.org/webrepeatmaskerhelp.html)
 ## Mapping
 ### BWA (step 5)
 BWA is a program used for mapping (aligning) low-divergent sequences against a large reference genome.
