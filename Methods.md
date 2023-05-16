@@ -176,7 +176,7 @@ $pilon_assembly_dir/pilon_assembly_improvement.fasta
 <b> Where: </b>  
 
 •	quast.py: signals that the python-script “quast.py” should be executed  
-•	--est-ref-size: The user can specify the estimated size of the reference genome/assembly for computing NGx statistics, if there is no reference genome (in this case, neither canu nor pilon can be viewed as a reference), specified in the -r option of the quast.  
+•	--est-ref-size: The user can specify the estimated size of the reference genome/assembly for computing NGx statistics, if there is no reference genome (in the case of this example command, neither canu nor pilon can be viewed as a reference), specified in the -r option of the quast.  
 •	--output-dir: Specifies where the output files from quast will be saved  
 •	<.fasta>: Specifies which fasta assembly file(s) will be evaluated  
 
