@@ -7,12 +7,14 @@ On top of the genome assembly, transcriptomic analysis will be performed on duri
 The RNA samples will be compared to three other cultivars within the Durio genus and interesting regulation patterns as well as biological pathways will be searched for using differential expression analysis, to try to find the distinguishing features of Durian zibethinus compared to its genus.
 ### Goals
 ### Type of sample and data
-|Data source | Sample type | Sequence type|
-| --- | ----------- | ----------- |
-|DNA| Fruit stalk of durian | Pacbio long reads |
-|DNA| Fruit stalk of durian | Illumina short reads |
-|RNA| Fruit arils from Musan King, Monthong, and Puang Manee | Illumina short reads |
-|RNA| Root,Stem and leaf from Musan King, Monthong, and Puang Manee | Illumina short reads |
+#### Genomic data:
+|Run|Cultivar|Instrument|LibraryName|Sample Name|Tissue|
+|:----|:----|:----|:----|:----|:----|
+|SRR6058604|Musang King|Illumina HiSeq 2500|WGS_ILLUMINA_D1_MSK|MSK_D1|Fruit stalk|
+|SRR6037732|Musang King|PacBio RS II|WGS_D1_MSK|MSK_D1|Fruit stalk|
+
+#### Transcriptomic data:
+
 
 
 
