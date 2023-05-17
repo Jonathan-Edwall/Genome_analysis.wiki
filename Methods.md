@@ -37,7 +37,9 @@ MINLEN:36 \
 •	SLIDINGWINDOW: Performs a sliding window trimming approach. Trimmomatic will start to scan at the 5‟ end and then clip the read once the average quality within the sliding window falls below a threshold.  
 •	MINLEN: Parameter that specifies the minimum length of reads. If the length of a read is shorter than the specified value, the read will be discarded from the file.  
 
-Note: The values for LEADING,TRAILING,SLIDINGWINDOW and MINLEN are the default values for trimmomatic.
+<b> Note: </b>    
+
+The values for LEADING,TRAILING,SLIDINGWINDOW and MINLEN are the default values used for trimmomatic.
 
 <b> Source: </b>  
 http://www.usadellab.org/cms/uploads/supplementary/Trimmomatic/TrimmomaticManual_V0.32.pdf
