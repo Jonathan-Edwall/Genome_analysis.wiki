@@ -227,7 +227,8 @@ STAR \
 
 <b> Where: </b>  
 
-•	--runThreadN: Specifies number of threads used in the alignment process  
+•	--runThreadN: Specifies number of threads used in the alignment process. Here it is set as 8 to allow for faster computation by parallelizing more of the work.  
+  
 •	--genomeDir: Specifies the directory where the previously generated genome index is stored in  
 •	--readFilesIn: Specifies the rna-seq files that will be mapped  
 •	--readFilesCommand zcat: Specifies that the rna-seq files are in gzip format and will be unzipped using zcat, to be used by star.   
