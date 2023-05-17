@@ -368,7 +368,8 @@ $gene_feature_file_dir/genemark.gtf \
 
 •	--format bam: Specifies that the input-files will be in BAM-format  
 •	--order pos: Specifies that the input-file will be sorted by position  
-(This was achieved by using this option in step 14 star: --outSAMtype BAM SortedByCoordinate)
+(This was achieved by using this option in step 14 star: --outSAMtype BAM SortedByCoordinate)  
+
 •	--stranded no: Specifies that the data is not stranded. A read is considered overlapping with a feature regardless of whether it is mapped to the same or the opposite strand as the feature.  
 •	--nonunique none: Reads that align to or are assigned to more than one feature in the overlap will not be included in the gene count.  
 •	--type exon: Specifies that counts should be calculated based on the exonic regions.  
@@ -395,7 +396,7 @@ dependence in the counted reads against gene features under different conditions
 <b> Using the sources below, an r-script was made for differential gene expression analysis that included these plots for inter and intra-species analysis: </b>  
 
 •	PCA-plot  
-•	Heatmap of 10 most diverging genes   
+•	Heatmap of the 10 most differntially expressed genes   
 •	Volcano plot  
 
 <b> Sources: </b>  
