@@ -69,10 +69,11 @@ useGrid=false corMaxEvidenceErate=0.15
   
 •	-p: a parameter that sets the prefix for the output files  
 •	-d : parameter that sets the output directory for the canu run  
-•	-genomeSize: an option for the user to estimate the genome size of the genome to be assembled.  
+•	-genomeSize: an option for the user to estimate the genome size of the genome to be assembled. It was estimated to be 24.2 by comparing with the size of the reference assembly for scaffold 10.  
 •	-pacbio: sets pacbio as the source of the raw long reads & additionally as an argument, receives the input file of long read data that the assembly will be based on.  
-•	useGrid is an option for the user to parallelize the assembly to speed up the process, if set True.  
-•	corMaxEvidenceErate is an option to limit read correction to only be made on overlaps with higher error rate than the specified threshold-value.   
+•	useGrid is an option for the user to parallelize the assembly to speed up the process, if set True. Here, the default value of usegrid=false is set.    
+•	corMaxEvidenceErate is an option to limit read correction to only be made on overlaps with higher error rate than the specified threshold-value.
+here, the default value of corMaxEvidenceErate=0.15 is chosen.    
 
 <b> Source: </b>  
 https://canu.readthedocs.io/en/latest/quick-start.html
