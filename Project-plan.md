@@ -68,14 +68,16 @@ Interesting regulation patterns as well as biological pathways will be searched 
 ### Plan for long running times
 
 ## Data management plan
-### Example structure
+Structure:
+![image](https://github.com/Jonathan-Edwall/Genome_analysis/assets/92929542/8af920bd-453e-4383-ab88-0f9cd3bdec7b)
+
 
 ![Data management plan](https://user-images.githubusercontent.com/92929542/228580691-24bb6518-3a61-4922-94b4-6acacb507009.png)
 
-Where the data being used will be divided up like this:
-![image](https://user-images.githubusercontent.com/92929542/228581674-aab4a98b-7d89-4c9a-99c5-a869baccb091.png)
-Where the results will be divided up like this:
-![image](https://user-images.githubusercontent.com/92929542/228581713-ce3b7025-1b63-410b-8500-1a62d1c2d4fc.png)
+Where the data is being divided up like this:
+![image](https://github.com/Jonathan-Edwall/Genome_analysis/assets/92929542/9e7d7b95-b3bc-4e2a-b3fb-f8209c01692f)
+Where the results is being divided up like this:
+![image](https://github.com/Jonathan-Edwall/Genome_analysis/assets/92929542/bc4b2c71-4005-426e-aee9-f1b88e6413f4)
 
 
 
