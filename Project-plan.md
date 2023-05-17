@@ -72,8 +72,6 @@ Structure:
 ![image](https://github.com/Jonathan-Edwall/Genome_analysis/assets/92929542/8af920bd-453e-4383-ab88-0f9cd3bdec7b)
 
 
-![Data management plan](https://user-images.githubusercontent.com/92929542/228580691-24bb6518-3a61-4922-94b4-6acacb507009.png)
-
 Where the data is being divided up like this:
 ![image](https://github.com/Jonathan-Edwall/Genome_analysis/assets/92929542/9e7d7b95-b3bc-4e2a-b3fb-f8209c01692f)
 Where the results is being divided up like this:
