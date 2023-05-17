@@ -14,6 +14,18 @@ The RNA samples will be compared to three other cultivars within the Durio genus
 |SRR6037732|Musang King|PacBio RS II|WGS_D1_MSK|MSK_D1|Fruit stalk|
 
 #### Transcriptomic data:
+|Run|Cultivar|Instrument|LibraryName|Sample Name|Tissue|
+|:----|:----|:----|:----|:----|:----|
+|SRR6156066|Monthong|Illumina HiSeq 2500|WTS_MT_ARIL2|MT_ARIL|Aril|
+|SRR6156067|Monthong|Illumina HiSeq 2500|WTS_MT_ARIL3|MT_ARIL|Aril|
+|SRR6156069|Monthong|Illumina HiSeq 2500|WTS_MT_ARIL1|MT_ARIL|Aril|
+|SRR6040092|Musang King|Illumina HiSeq 2500|WTS_D1_MSK_LEAF|D1_MSK_LEAF|Leaf|
+|SRR6040093|Musang King|Illumina HiSeq 2500|WTS_D1_MSK_ROOT|D1_MSK_ROOT|Root|
+|SRR6040094|Musang King|Illumina HiSeq 2500|WTS_D1_MSK_ARIL2|D1_MSK_ARIL|Aril|
+|SRR6040095|Musang King|Illumina HiSeq 2500|WTS_D1_MSK_ARIL1|D1_MSK_ARIL|Aril|
+|SRR6040096|Musang King|Illumina HiSeq 2500|WTS_D1_MSK_STEM|D1_MSK_STEM|Stem|
+|SRR6040097|Musang King|Illumina HiSeq 2500|WTS_D1_MSK_ARIL3|D1_MSK_ARIL|Aril|
+
 
 
 
