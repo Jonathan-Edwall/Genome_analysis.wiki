@@ -1,5 +1,5 @@
 # Assembly quality assessment
-Due to time constraints I did not have time to rerun QUAST with correct parameters to compare it with a referenec genome. Therefore the quality of the assembly is difficult to assess
+Due to time constraints I did not have time to rerun QUAST with correct parameters to compare it with a reference genome. Therefore the quality of the assembly is difficult to assess
 # Differential expression analyses
 
 ## PCA
