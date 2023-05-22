@@ -312,7 +312,7 @@ getAnnoFastaFromJoingenes.py -g genome.fa -f GeneMark-ET/genemark.gtf -o get_Ann
 ### EggNOGmapper (step 12)
 EggNOG-mapper is a tool for fast functional annotation of already predicted sequences (works both for genes and proteins) using precomputed eggNOG-based orthology entries. It has an online web server.  
 
-In this project, <b> eggNOG-mapper web </b> was used to structurally annotate the final genome assembly. The input-file is a final gene set with protein sequences-file, which was retrieved by running the getAnnoFastaFromJoingenes.py script on the braker output in step 11.  
+In this project, <b> eggNOG-mapper web </b> was used to functionally annotate the final genome assembly. The input-file is a final gene set with protein sequences-file, which was retrieved by running the getAnnoFastaFromJoingenes.py script on the braker output in step 11.  
 
 <b> Before the program was run: </b>  
 
