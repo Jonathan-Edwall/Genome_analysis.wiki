@@ -1,12 +1,6 @@
 # Assembly quality assessment
 Due to time constraints I did not have time to rerun QUAST with correct parameters to compare it with a reference genome. Therefore the quality of the assembly is difficult to assess
 
-<b> Update: I am feeling a bit overwhelmed right now, but apparently I succeeded with my quast using a reference, as can be seen by this commit from 3 weeks ago:  
-https://github.com/Jonathan-Edwall/Genome_analysis/commit/df57ff36c02a8c7709ab44f2616d78ba72e3240d
-
-This commit was wrongly named "Added output results from canu (with reference genome)".
-However this does not help the fact that I couldn't do any assembly quality assesment in time </b>
-
 
 # Differential expression analyses
 
